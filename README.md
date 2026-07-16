@@ -1,68 +1,82 @@
 <p align="center">
-  <a href="https://github.com/khizarahmed2312">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=826&text=Hello!%20I'm%20Khizar%20Ahmed" alt="Hello! I&#39;m Khizar Ahmed" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea043,100:2f81f7&height=200&section=header&text=Khizar%20Ahmed&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Web%20Developer&descAlignY=62&descSize=18" alt="header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=400&height=44&lines=Code%2CDesign%20and%20thoughts;Turning%20Ideas%20Into%20Codes" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+clean+%2C+responsive+web+experiences;Turning+ideas+into+working+products;HTML+%E2%80%A2+CSS+%E2%80%A2+JS+%E2%80%A2+PHP+%E2%80%A2+Laravel" alt="Typing SVG" />
 </p>
-
-###  About Me
-
-Full Stack Developer
-
- &nbsp;I'm currently working on **On a Focus Tool**  
- &nbsp;Pronouns: **He/Him**
-
-###  Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
-###  Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/khizar-ahmed-9530b33a4?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:khizar4a@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-###  GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=khizarahmed2312&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=khizarahmed2312&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
-
-###  Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=khizarahmed2312&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
-###  
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+  <img src="https://img.shields.io/badge/Karachi%2C%20Pakistan-2ea043?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Internships-2f81f7?style=flat-square&logo=apachespark&logoColor=white" />
 </p>
 
 ---
-<p align="center"><i> From <a href="https://github.com/khizarahmed2312">khizarahmed2312</a></i></p>
+
+### About Me
+
+I'm a Full Stack Developer based in Karachi, focused on writing clean, responsive code and building tools that solve real problems.
+
+- Currently building **Focus Flow** — a focus/productivity tool
+- Expanding into full-stack development with **PHP & Laravel**
+- Open to freelance projects and internship opportunities
+- Pronouns: **He/Him**
+
+### Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,py,php,mysql,bash,html,css,laravel,tailwind,bootstrap,jquery,git,github,vscode,figma,linux&theme=dark" alt="tech stack" />
+</p>
+
+### Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Focus-Flow](https://github.com/khizarahmed2312/Focus-Flow)**
+
+A focus and productivity tool designed to help users stay on task — currently in active development.
+
+`HTML`
+
+</td>
+<td width="50%" valign="top">
+
+**[BrightWorld](https://github.com/khizarahmed2312/BrightWorld)**
+
+Responsive e-commerce website with product listings and a clean UI — built with HTML, CSS, JS, Bootstrap & jQuery.
+
+`HTML` `CSS` `JavaScript` `Bootstrap` `jQuery`
+
+</td>
+</tr>
+</table>
+
+### GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=khizarahmed2312&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2f81f7&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=khizarahmed2312&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=khizarahmed2312&theme=tokyonight&hide_border=true&background=00000000&ring=2ea043&fire=2f81f7" alt="streak stats" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=khizarahmed2312&bg_color=00000000&color=2f81f7&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+</p>
+
+### Let's Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/khizar-ahmed-9530b33a4" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:khizar4a@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea043,100:2f81f7&height=100&section=footer" alt="footer" />
+</p>
+
+<p align="center"><i>From <a href="https://github.com/khizarahmed2312">khizarahmed2312</a></i></p>
