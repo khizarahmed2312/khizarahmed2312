@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Karachi%2C%20Pakistan-f97316?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Building%20%26%20Shipping-dc2626?style=flat-square&logo=fire&logoColor=white" />
+  <img src="https://img.shields.io/badge/Fueled%20by-Coffee%20%26%20Code-dc2626?style=flat-square&logo=buymeacoffee&logoColor=white" />
 </p>
 
 ---
